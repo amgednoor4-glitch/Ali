@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Helvetica Neue", Arial, sans-serif;
+  --color-primary-900: #1A2B3C;
+  --color-primary-800: #2C3E50;
+  --color-primary-950: #14212E;
+  --color-accent-500: #C5A059;
+  --color-accent-600: #b08e4d;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F8FAFC;
+  color: #0f172a;
+}
